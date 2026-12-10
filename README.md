@@ -40,11 +40,11 @@
 </div>
 
 <div align="center">
-<a href="https://github.com/knative-extensions/eventing-natss">
-  <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=knative-extensions&repo=eventing-natss&theme=github_dark&hide_border=true" />
-</a>
 <a href="https://github.com/open-cluster-management-io/cluster-proxy">
   <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=open-cluster-management-io&repo=cluster-proxy&theme=github_dark&hide_border=true" />
+</a>
+<a href="https://github.com/knative-extensions/eventing-natss">
+  <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=knative-extensions&repo=eventing-natss&theme=github_dark&hide_border=true" />
 </a>
 </div>
 
@@ -61,26 +61,26 @@
 <a href="https://github.com/open-cluster-management-io/enhancements">
   <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=open-cluster-management-io&repo=enhancements&theme=github_dark&hide_border=true" />
 </a>
+<a href="https://github.com/kubernetes-sigs/apiserver-network-proxy">
+  <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=kubernetes-sigs&repo=apiserver-network-proxy&theme=github_dark&hide_border=true" />
+</a>
+</div>
+
+<div align="center">
 <a href="https://github.com/kubernetes-sigs/contributor-playground">
   <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=kubernetes-sigs&repo=contributor-playground&theme=github_dark&hide_border=true" />
 </a>
-</div>
-
-<div align="center">
 <a href="https://github.com/suthio/redash-mcp">
   <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=suthio&repo=redash-mcp&theme=github_dark&hide_border=true" />
 </a>
-<a href="https://github.com/kubernetes/community">
-  <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=kubernetes&repo=community&theme=github_dark&hide_border=true" />
-</a>
 </div>
 
 <div align="center">
+<a href="https://github.com/kubernetes/community">
+  <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=kubernetes&repo=community&theme=github_dark&hide_border=true" />
+</a>
 <a href="https://github.com/kubernetes/enhancements">
   <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=kubernetes&repo=enhancements&theme=github_dark&hide_border=true" />
-</a>
-<a href="https://github.com/kubernetes-sigs/apiserver-network-proxy">
-  <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=kubernetes-sigs&repo=apiserver-network-proxy&theme=github_dark&hide_border=true" />
 </a>
 </div>
 
@@ -97,8 +97,8 @@
 <a href="https://github.com/kubernetes-sigs/multicluster-runtime">
   <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=kubernetes-sigs&repo=multicluster-runtime&theme=github_dark&hide_border=true" />
 </a>
-<a href="https://github.com/open-cluster-management-io/managed-serviceaccount">
-  <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=open-cluster-management-io&repo=managed-serviceaccount&theme=github_dark&hide_border=true" />
+<a href="https://github.com/kubefleet-dev/kubefleet">
+  <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=kubefleet-dev&repo=kubefleet&theme=github_dark&hide_border=true" />
 </a>
 </div>
 <!-- CONTRIB-PROJECTS:END -->
