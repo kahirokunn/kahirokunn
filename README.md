@@ -94,11 +94,11 @@
 </div>
 
 <div align="center">
-<a href="https://github.com/k0sproject/k0smotron">
-  <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=k0sproject&repo=k0smotron&theme=github_dark&hide_border=true" />
-</a>
 <a href="https://github.com/open-cluster-management-io/api">
   <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=open-cluster-management-io&repo=api&theme=github_dark&hide_border=true" />
+</a>
+<a href="https://github.com/open-cluster-management-io/open-cluster-management-io.github.io">
+  <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=open-cluster-management-io&repo=open-cluster-management-io.github.io&theme=github_dark&hide_border=true" />
 </a>
 </div>
 <!-- CONTRIB-PROJECTS:END -->
