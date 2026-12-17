@@ -119,6 +119,10 @@
 
 *Coordinating SIG UI and supporting the community behind Kubernetes user interfaces*
 
+**[SIG Multicluster Tech Lead](https://github.com/kubernetes/community/tree/main/sig-multicluster)**
+
+*Guiding the design of APIs and tools for managing multiple Kubernetes clusters*
+
 ### 🏆 Kubernetes Contributor Awards
 
 **[2026 Kubernetes Contributor Award — SIG Multicluster](https://www.kubernetes.dev/community/awards/2026/#multicluster)**
