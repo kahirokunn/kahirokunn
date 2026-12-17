@@ -40,17 +40,17 @@
 </div>
 
 <div align="center">
-<a href="https://github.com/open-cluster-management-io/ocm">
-  <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=open-cluster-management-io&repo=ocm&theme=github_dark&hide_border=true" />
-</a>
 <a href="https://github.com/knative-extensions/eventing-natss">
   <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=knative-extensions&repo=eventing-natss&theme=github_dark&hide_border=true" />
+</a>
+<a href="https://github.com/open-cluster-management-io/enhancements">
+  <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=open-cluster-management-io&repo=enhancements&theme=github_dark&hide_border=true" />
 </a>
 </div>
 
 <div align="center">
-<a href="https://github.com/open-cluster-management-io/enhancements">
-  <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=open-cluster-management-io&repo=enhancements&theme=github_dark&hide_border=true" />
+<a href="https://github.com/kubernetes/community">
+  <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=kubernetes&repo=community&theme=github_dark&hide_border=true" />
 </a>
 <a href="https://github.com/kubernetes-sigs/headlamp">
   <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=kubernetes-sigs&repo=headlamp&theme=github_dark&hide_border=true" />
@@ -58,26 +58,17 @@
 </div>
 
 <div align="center">
+<a href="https://github.com/open-cluster-management-io/ocm">
+  <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=open-cluster-management-io&repo=ocm&theme=github_dark&hide_border=true" />
+</a>
 <a href="https://github.com/kubernetes-sigs/apiserver-network-proxy">
   <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=kubernetes-sigs&repo=apiserver-network-proxy&theme=github_dark&hide_border=true" />
 </a>
+</div>
+
+<div align="center">
 <a href="https://github.com/kubernetes-sigs/contributor-playground">
   <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=kubernetes-sigs&repo=contributor-playground&theme=github_dark&hide_border=true" />
-</a>
-</div>
-
-<div align="center">
-<a href="https://github.com/suthio/redash-mcp">
-  <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=suthio&repo=redash-mcp&theme=github_dark&hide_border=true" />
-</a>
-<a href="https://github.com/kubernetes/community">
-  <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=kubernetes&repo=community&theme=github_dark&hide_border=true" />
-</a>
-</div>
-
-<div align="center">
-<a href="https://github.com/kubernetes/enhancements">
-  <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=kubernetes&repo=enhancements&theme=github_dark&hide_border=true" />
 </a>
 <a href="https://github.com/open-cluster-management-io/managed-serviceaccount">
   <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=open-cluster-management-io&repo=managed-serviceaccount&theme=github_dark&hide_border=true" />
@@ -85,11 +76,11 @@
 </div>
 
 <div align="center">
-<a href="https://github.com/knative/docs">
-  <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=knative&repo=docs&theme=github_dark&hide_border=true" />
+<a href="https://github.com/kubernetes/enhancements">
+  <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=kubernetes&repo=enhancements&theme=github_dark&hide_border=true" />
 </a>
-<a href="https://github.com/grpc/grpc-node">
-  <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=grpc&repo=grpc-node&theme=github_dark&hide_border=true" />
+<a href="https://github.com/kubernetes/org">
+  <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=kubernetes&repo=org&theme=github_dark&hide_border=true" />
 </a>
 </div>
 
@@ -97,8 +88,17 @@
 <a href="https://github.com/open-cluster-management-io/api">
   <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=open-cluster-management-io&repo=api&theme=github_dark&hide_border=true" />
 </a>
+<a href="https://github.com/suthio/redash-mcp">
+  <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=suthio&repo=redash-mcp&theme=github_dark&hide_border=true" />
+</a>
+</div>
+
+<div align="center">
 <a href="https://github.com/open-cluster-management-io/open-cluster-management-io.github.io">
   <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=open-cluster-management-io&repo=open-cluster-management-io.github.io&theme=github_dark&hide_border=true" />
+</a>
+<a href="https://github.com/open-cluster-management-io/addon-contrib">
+  <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=open-cluster-management-io&repo=addon-contrib&theme=github_dark&hide_border=true" />
 </a>
 </div>
 <!-- CONTRIB-PROJECTS:END -->
