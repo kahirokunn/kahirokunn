@@ -52,17 +52,8 @@
 <a href="https://github.com/open-cluster-management-io/enhancements">
   <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=open-cluster-management-io&repo=enhancements&theme=github_dark&hide_border=true" />
 </a>
-<a href="https://github.com/kubernetes-sigs/apiserver-network-proxy">
-  <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=kubernetes-sigs&repo=apiserver-network-proxy&theme=github_dark&hide_border=true" />
-</a>
-</div>
-
-<div align="center">
-<a href="https://github.com/kubernetes-sigs/contributor-playground">
-  <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=kubernetes-sigs&repo=contributor-playground&theme=github_dark&hide_border=true" />
-</a>
-<a href="https://github.com/suthio/redash-mcp">
-  <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=suthio&repo=redash-mcp&theme=github_dark&hide_border=true" />
+<a href="https://github.com/open-cluster-management-io/ocm">
+  <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=open-cluster-management-io&repo=ocm&theme=github_dark&hide_border=true" />
 </a>
 </div>
 
@@ -70,35 +61,44 @@
 <a href="https://github.com/open-cluster-management-io/lab">
   <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=open-cluster-management-io&repo=lab&theme=github_dark&hide_border=true" />
 </a>
-<a href="https://github.com/open-cluster-management-io/ocm">
-  <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=open-cluster-management-io&repo=ocm&theme=github_dark&hide_border=true" />
+<a href="https://github.com/kubernetes-sigs/apiserver-network-proxy">
+  <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=kubernetes-sigs&repo=apiserver-network-proxy&theme=github_dark&hide_border=true" />
 </a>
 </div>
 
 <div align="center">
+<a href="https://github.com/suthio/redash-mcp">
+  <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=suthio&repo=redash-mcp&theme=github_dark&hide_border=true" />
+</a>
 <a href="https://github.com/kubernetes/enhancements">
   <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=kubernetes&repo=enhancements&theme=github_dark&hide_border=true" />
 </a>
+</div>
+
+<div align="center">
 <a href="https://github.com/kubernetes-sigs/headlamp">
   <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=kubernetes-sigs&repo=headlamp&theme=github_dark&hide_border=true" />
 </a>
-</div>
-
-<div align="center">
 <a href="https://github.com/kubernetes/org">
   <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=kubernetes&repo=org&theme=github_dark&hide_border=true" />
 </a>
+</div>
+
+<div align="center">
 <a href="https://github.com/open-cluster-management-io/managed-serviceaccount">
   <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=open-cluster-management-io&repo=managed-serviceaccount&theme=github_dark&hide_border=true" />
+</a>
+<a href="https://github.com/valkey-io/valkey-helm">
+  <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=valkey-io&repo=valkey-helm&theme=github_dark&hide_border=true" />
 </a>
 </div>
 
 <div align="center">
-<a href="https://github.com/cloudevents/sdk-javascript">
-  <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=cloudevents&repo=sdk-javascript&theme=github_dark&hide_border=true" />
+<a href="https://github.com/knative/operator">
+  <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=knative&repo=operator&theme=github_dark&hide_border=true" />
 </a>
-<a href="https://github.com/valkey-io/valkey-helm">
-  <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=valkey-io&repo=valkey-helm&theme=github_dark&hide_border=true" />
+<a href="https://github.com/terrakube-io/terrakube-helm-chart">
+  <img align="center" src="https://readme-stats-fast.vercel.app/api/pin/?username=terrakube-io&repo=terrakube-helm-chart&theme=github_dark&hide_border=true" />
 </a>
 </div>
 <!-- CONTRIB-PROJECTS:END -->
